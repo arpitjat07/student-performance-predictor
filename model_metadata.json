@@ -1,0 +1,51 @@
+{
+    "model_name": "Logistic Regression",
+    "accuracy": 0.942,
+    "f1_score": 0.9410334719036697,
+    "feature_columns": [
+        "age",
+        "gender",
+        "academic_level",
+        "study_hours",
+        "self_study_hours",
+        "online_classes_hours",
+        "social_media_hours",
+        "gaming_hours",
+        "sleep_hours",
+        "screen_time_hours",
+        "exercise_minutes",
+        "caffeine_intake_mg",
+        "part_time_job",
+        "upcoming_deadline",
+        "internet_quality",
+        "mental_health_score",
+        "focus_index",
+        "burnout_level",
+        "productivity_score"
+    ],
+    "performance_classes": [
+        "Fail",
+        "Pass"
+    ],
+    "training_date": "2026-04-27T01:47:36.174144",
+    "dataset_rows": 5000,
+    "dataset_cols": 21,
+    "all_model_results": {
+        "Logistic Regression": {
+            "accuracy": 0.942,
+            "f1_score": 0.9410334719036697
+        },
+        "Random Forest Classifier": {
+            "accuracy": 0.937,
+            "f1_score": 0.9353876842544061
+        },
+        "Gradient Boosting Classifier": {
+            "accuracy": 0.928,
+            "f1_score": 0.928
+        },
+        "Perceptron": {
+            "accuracy": 0.908,
+            "f1_score": 0.9120747324505714
+        }
+    }
+}

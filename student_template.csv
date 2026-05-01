@@ -1,0 +1,6 @@
+age,gender,academic_level,study_hours,self_study_hours,online_classes_hours,social_media_hours,gaming_hours,sleep_hours,screen_time_hours,exercise_minutes,caffeine_intake_mg,part_time_job,upcoming_deadline,internet_quality,mental_health_score,focus_index,burnout_level,productivity_score
+21,Male,Undergraduate,7.5,3.0,2.0,1.5,0.5,7.5,6.0,60,100,No,Yes,Good,8,42.0,25.0,65.0
+18,Female,High School,3.0,1.0,1.5,4.5,3.0,5.5,10.0,20,350,Yes,No,Poor,3,15.0,72.0,18.0
+24,Other,Postgraduate,8.0,4.5,1.0,1.0,0.0,8.0,4.0,90,50,No,Yes,Good,9,55.0,20.0,80.0
+17,Male,High School,2.0,0.5,2.5,5.0,4.0,6.0,11.0,10,400,No,No,Poor,2,10.0,80.0,12.0
+22,Female,Undergraduate,6.0,2.5,3.0,2.0,1.0,7.0,7.0,45,150,Yes,Yes,Average,6,35.0,45.0,50.0
